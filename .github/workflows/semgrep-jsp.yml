@@ -57,4 +57,4 @@ jobs:
           SEMGREP_APP_TOKEN: ${{ secrets.SEMGREP_APP_TOKEN }}
           SEMGREP_BRANCH: jsp-converted
           SEMGREP_COMMIT: ${{ env.JSP_COMMIT }}
-          SEMGREP_BASELINE_REF: jsp-converted  
+
